@@ -26,4 +26,4 @@ Welcome to the tslog wiki!
    `brew install helm`
 10. install Tiller. (note: it is required every time after minikube start)
 
-   `helm init`
+    `helm init`
